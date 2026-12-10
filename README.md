@@ -6,7 +6,7 @@
 
 Large-scale distributed systems, AI infrastructure, data science, and high-concurrency system design.
 
-[jason.q.wang@outlook.com](mailto:jason.q.wang@outlook.com) · (+61) 0423575807
+[jason.q.wang@outlook.com](mailto:jason.q.wang@outlook.com)
 
 ---
 
